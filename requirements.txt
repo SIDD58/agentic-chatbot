@@ -1,0 +1,14 @@
+chromadb
+langchain-chroma
+tiktoken
+langchain
+langgraph
+langsmith
+langchain-openai
+openai
+pandas
+python-dotenv
+langchain-docling 
+langchain-community 
+langchain-text-splitters
+langgraph
